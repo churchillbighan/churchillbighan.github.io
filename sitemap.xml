@@ -1,9 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-    <url>
-        <loc>https://churchillbighan.github.io/</loc>
-    </url>
-
+  <url><loc>https://churchillbighan.github.io/</loc></url>
+  <url><loc>https://churchillbighan.github.io/blog/</loc></url>
+  <url><loc>https://churchillbighan.github.io/articles/first-article.html</loc></url>
+  <url><loc>https://churchillbighan.github.io/blog/articles/why-nigerian-politicians-need-poverty.html</loc></url>
+  <url><loc>https://churchillbighan.github.io/blog/articles/why-nigerians-have-normalized-suffering.html</loc></url>
+  <url><loc>https://churchillbighan.github.io/blog/articles/kidnapping-is-paying-somebody.html</loc></url>
+  <url><loc>https://churchillbighan.github.io/blog/articles/how-elections-are-rigged-in-nigeria.html</loc></url>
+  <url><loc>https://churchillbighan.github.io/blog/articles/90-percent-of-nigerians-belong-in-a-psychiatric-hospital.html</loc></url>
+  <url><loc>https://churchillbighan.github.io/blog/articles/the-best-way-to-become-a-good-person-is-to-die.html</loc></url>
+  <url><loc>https://churchillbighan.github.io/blog/articles/how-to-do-money-laundering-in-nigeria-without-getting-caught.html</loc></url>
+  <url><loc>https://churchillbighan.github.io/blog/articles/iranian-israeli-citizenship.html</loc></url>
+  <url><loc>https://churchillbighan.github.io/blog/articles/hausa-fulani-insecurity.html</loc></url>
+  <url><loc>https://churchillbighan.github.io/blog/articles/tinubu-is-like-jesus-christ-says-reno-omokri.html</loc></url>
+  <url><loc>https://churchillbighan.github.io/blog/articles/kaduna-was-never-rejecting-a-muslim-governor.html</loc></url>
+  <url><loc>https://churchillbighan.github.io/blog/articles/80-dead-zero-arrests-na-so-we-dey-live.html</loc></url>
+  <url><loc>https://churchillbighan.github.io/blog/articles/natasha-efcc-108-senators.html</loc></url>
 </urlset>
